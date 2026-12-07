@@ -17,7 +17,7 @@ In the highlighted code snippet, fill in the "ssid" with your WiFi network SSID 
 
 |image01|
 
-By default, the WebSocket Viewer file is loaded from htdocs.h.
+By default, the WebSocket Viewer file is loaded from `htdocs.h <https://github.com/Ameba-AIoT/ameba-arduino-pro2/blob/dev/Arduino_package/hardware/libraries/Multimedia/src/htdocs.h>`__.
 
 Alternatively, the file can be loaded from a SD card. To load it from the SD card,
 
@@ -26,7 +26,7 @@ Alternatively, the file can be loaded from a SD card. To load it from the SD car
 |image02|
 
 2. Format the SD card as FAT32 using Windows OS.
-3. Copy htdocs.bin to the root directory of the SD card.
+3. Copy `htdocs.bin <https://github.com/Ameba-AIoT/ameba-arduino-pro2/blob/dev/Arduino_package/hardware/libraries/Multimedia/src/htdocs.bin>`__ to the root directory of the SD card.
 4. Insert the SD card into the board.
 
 Compile the code and upload it to Ameba. After pressing the Reset button, wait for the Ameba Pro 2 board to connect to the WiFi network. The board's IP address will be shown in the Serial Monitor.
