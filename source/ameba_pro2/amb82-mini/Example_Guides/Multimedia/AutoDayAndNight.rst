@@ -64,16 +64,6 @@ If you are using the adapter board ensure that this is in the example before run
 
 |image04|
 
-There are 2 ALS demos in this example. The default is using software ALS.
-
-When using the hardware ALS, configure both the software and hardware as described below.
-
-For software setup, initialize the ALS with `HW_ALS` instead of `SW_ALS`.
-
-.. code:: cpp
-
-   AmbientLightSensor ALS(HW_ALS);
-
 For hardware setup, connect them to the AMB82-mini on GPIO Pin E4 for the SDA line and GPIO Pin E3 for the SCL line. If your HW ALS is mounted on the camera sensor module like the one above, you may follow the pin connections accordingly.
 
 +-----------------------------------------------------+
@@ -91,6 +81,15 @@ For hardware setup, connect them to the AMB82-mini on GPIO Pin E4 for the SDA li
 |image05|
 
 |image06|
+
+There are 2 ALS demos in this example. The default is using software ALS.
+
+When using the hardware ALS, initialize the ALS with ``HW_ALS`` instead of ``SW_ALS``.
+
+.. code:: cpp
+
+   AmbientLightSensor ALS(HW_ALS);
+
 
 In the highlighted code snippet, fill in the "ssid" with your WiFi network SSID and "pass" with the network password.
 
