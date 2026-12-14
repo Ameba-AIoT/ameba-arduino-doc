@@ -15,6 +15,9 @@ Connect the "Micro USB" into Arduino IDE device. Open the sample code in :guilab
 
 |image01|
 
+.. note:: 
+   Please ensure that the correct camera sensor option is selected. :guilabel:`Tools -> Camera Options -> <sensor_model>`
+
 Review the USB cam driver as following picture.
 
 |image02|
@@ -23,10 +26,22 @@ It is optional to open the Serial Monitor, review the processing log. At this st
 
 |image03|
 
-Additional
-----------
+Using AmebaPro2 as a USB Camera
+---------------------------------
 
-For others common PC applications (e.g., Windows apps, VLC, Zoom, OBS, and Google Meet), define the encoder UVCD_MJPG value to **1**, and for all other applications, set it to **0** in `UVCD_pram.h <https://github.com/Ameba-AIoT/ameba-arduino-pro2/blob/dev/Arduino_package/hardware/libraries/USB/src/UVCD_pram.h>`__ within your Arduino environment.
+For others common PC applications (e.g., Windows apps, VLC, Zoom, OBS, and Google Meet), define the encoder UVCD_MJPG value to **1**, and for all other encoder options, set it to **0** in `UVCD_pram.h <https://github.com/Ameba-AIoT/ameba-arduino-pro2/blob/dev/Arduino_package/hardware/libraries/USB/src/UVCD_pram.h>`__ within your Arduino environment.
+
+.. _iq-tuning-uvcd:
+
+ISP Tuning Pro (IQ Tuning) Option
+------------------------------------
+
+Kindly ensure that the ``CONFIG_TUNING`` flag is enabled in ``project\realtek_amebapro2_v0_example\inc\platform_opts.h`` (it is enabled by default in Arduino SDK).
+
+Refer to the :ref:`iq-tuning-firmware-setup` for the RealCam (Realtek's IQ Tuning tool) setup.
+
+.. note::
+   To download RealCam, kindly visit `IQ Tuning Tool GitHub <https://github.com/Ameba-AIoT/ameba-tool-rtos-pro2/tree/main/IQ%20Tuning>`_ for more information.
 
 .. |image01| image:: ../../../../_static/amebapro2/Example_Guides/USB/UVC_Device/image01.png
    :width:  687 px
