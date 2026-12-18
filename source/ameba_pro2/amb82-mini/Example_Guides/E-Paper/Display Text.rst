@@ -10,7 +10,7 @@ Materials
    2.9inch e-Paper Module (B)/ 4.2inch e-Paper Module/ 7.5-inch E-Ink
    display HAT] x1
 
-.. note:: The ``Universal E-Paper Driver HAT`` using for all E-Papers is compatible with version V2.1 only.
+.. note:: The ``Universal E-Paper Driver HAT`` using for all E-Papers is compatible with version **V2.1** only.
 
 Example
 -------
@@ -42,6 +42,8 @@ Procedure
 Do note that Display Config should be set to B and Interface Config should be set to 0.
 
 |image04|
+
+.. tip:: AMB_D5 (PF12) of some AMB82-mini boards can't be pulled low fully, kindly switch to other GPIO pin for the RST configuration.
 
 Download the Eink zip library `AmebaEink.zip <https://github.com/Ameba-AIoT/ameba-arduino-pro2/tree/dev/Arduino_zip_libraries>`__
 Then install the AmebaEink.zip by navigating to :guilabel:`Sketch -> Include Library -> Add .ZIP Library…`
