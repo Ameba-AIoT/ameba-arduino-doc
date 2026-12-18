@@ -8,7 +8,7 @@ Materials
 
 -  Waveshare E-Paper [2.9inch E-Paper HAT (D)/ 2.9inch E-Paper V2/ 2.9inch e-Paper Module (B)/ 4.2inch e-Paper Module/ 7.5-inch E-Ink display HAT] x1
 
-.. note:: The ``Universal E-Paper Driver HAT`` using for all E-Papers is compatible with version V2.1 only.
+.. note:: The ``Universal E-Paper Driver HAT`` using for all E-Papers is compatible with version **V2.1** only.
 
 Example
 -------
@@ -40,6 +40,8 @@ Procedure
 Do note that Display Config should be set to B and Interface Config should be set to 0.
 
 |image04|
+
+.. tip:: AMB_D5 (PF12) of some AMB82-mini boards can't be pulled low fully, kindly switch to other GPIO pin for the RST configuration.
 
 Firstly, prepare a picture/photo and resize the image based on the e-Paper display that you are using. You can look for a photo resizing tool online, for example, the `Online Image Resizer <https://resizeimage.net/>`__ Simply follow the instructions on the website to resize the picture and download the resized image in JPEG format.
 
