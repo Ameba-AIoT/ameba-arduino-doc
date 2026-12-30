@@ -9,6 +9,7 @@ Welcome to Ameba AIoT Arduino Documentation!
    :caption: Ameba Pro2 EVBs:
 
    AMB82 mini <ameba_pro2/amb82-mini/index>
+   AMB82 zero <ameba_pro2/amb82-zero/index>
 
 .. toctree::
    :hidden:
@@ -28,6 +29,10 @@ Welcome to Ameba AIoT Arduino Documentation!
    .. tab:: Ameba Pro2
 
       - `AMB82 mini <ameba_pro2/amb82-mini/index.html>`_
+
+      |image02|
+
+      - `AMB82 zero <ameba_pro2/amb82-zero/index.html>`_
 
       |image02|
 
