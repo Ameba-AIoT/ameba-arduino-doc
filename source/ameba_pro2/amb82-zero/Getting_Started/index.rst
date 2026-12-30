@@ -5,4 +5,5 @@ Getting Started
    :maxdepth: 1
 
    Getting Started with Ameba
-   gugugaga
+   
+.. gugugaga
